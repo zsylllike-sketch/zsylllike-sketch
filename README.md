@@ -56,5 +56,7 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zsylllike-sketch&layout=compact&theme=dark&hide_border=true" />
+  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zsylllike-sketch&layout=compact&theme=dark&hide_border=true&cache_seconds=86400" />
+  &nbsp;&nbsp;
+  <img height="155" src="https://github-readme-stats.vercel.app/api?username=zsylllike-sketch&show_icons=true&theme=dark&hide_border=true&count_private=true&hide_rank=true&cache_seconds=86400" />
 </p>
