@@ -31,6 +31,8 @@
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 <p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
@@ -44,6 +46,7 @@
 
 | Project | Tech | Description |
 |---------|------|-------------|
+| [AI Automation Risk Analyzer](https://github.com/zsylllike-sketch/AI-ROI-Analyze) | Python · FastAPI · Streamlit · Pandas · rapidfuzz | End-to-end automation risk pipeline — live API + interactive UI, 4-tier ML occupation matching |
 | [Semantic Document Search Engine](https://github.com/zsylllike-sketch/semantic-search) | Python · sentence-transformers · SQLite | CLI semantic search over PDFs/TXT/MD using NLP embeddings |
 | [File Manager](https://github.com/zsylllike-sketch/File-Manager) | C++17 · wxWidgets | Desktop file manager with OS-level filesystem APIs |
 | [Budget Tracker](https://github.com/zsylllike-sketch/budget-tracker) | JavaScript · Chart.js | Client-side personal finance SPA with data visualization |
